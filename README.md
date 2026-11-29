@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="Mechatronics Engineer and QA Tester | Building, testing and improving systems." width="100%" />
+</p>
+
 # Hello there! I'm Praise Chinenye Mbakwe.
 
 **Mechatronics Engineering Graduate | Quality Assurance Tester**
